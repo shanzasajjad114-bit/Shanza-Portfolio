@@ -1,0 +1,5 @@
+.hire_btn{margin-left:12px}.text_logo{font-size:26px;font-weight:700;color:#001d38}.skill_text{color:#677;margin:4px 0 22px}.single_progress .label span{font-weight:600}
+.edu_card{border:1px solid #e9e9e9;padding:28px;margin-bottom:24px;background:#fff}.edu_card span{color:#888;font-size:14px}.edu_card h4{margin:8px 0}.edu_card p{margin:0;color:#677}
+.tags span{display:inline-block;border:1px solid #ddd;padding:4px 14px;margin:0 8px 8px 0;font-size:14px}.feat_list{padding-left:18px}.feat_list li{margin-bottom:8px;color:#677}
+.shots,.logo_grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}.shots a{display:block;border:1px solid #eee;color:#001d38}.shots img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}.shots span{display:block;padding:10px 14px;font-size:14px}
+.logo_item{border:1px solid #eee;text-align:center;padding-bottom:18px}.logo_item img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}.logo_item h4{margin:10px 0 2px}.logo_item span{color:#888;font-size:14px}.logo_grid{padding-bottom:60px}
